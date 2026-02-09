@@ -89,4 +89,4 @@ Each student record contains:
 1. Clone the repository
 2. Compile the program:
    ```bash
-   gcc school_management.c -o school
+   gcc proj_c.c -o school
